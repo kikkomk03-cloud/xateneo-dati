@@ -1,0 +1,544 @@
+{
+ "formato": 1,
+ "versione": 2026121601,
+ "anno": "2026/27",
+ "vecchiDal": "2027-08-01",
+ "atenei": {
+  "unimi.it": {
+   "scadenzaIsee": {
+    "it": "ISEE: entro il 10 ottobre 2026, oppure entro il 31 dicembre 2026 con 250 € in più. Al primo anno di magistrale i 250 € non si pagano.",
+    "en": "ISEE: by 10 October 2026, or by 31 December 2026 for an extra €250. First-year Master's students do not pay the €250."
+   },
+   "note": [
+    {
+     "it": "Area A: giurisprudenza, filosofia, lettere, storia, beni culturali e molti corsi di scienze politiche. Area B: corsi scientifici, sanitari, agrari e diversi corsi di economia, lingue e comunicazione. L'elenco completo è nel regolamento.",
+     "en": "Area A: law, philosophy, literature, history, cultural heritage and many political science courses. Area B: science, health and agriculture courses and several economics, language and communication courses. The full list is in the regulations."
+    },
+    {
+     "it": "Alla Statale il requisito dei CFU non cambia questo calcolo. Dal secondo anno, se sei in corso e hai il 90% dei CFU entro il 30 settembre, paghi 500 € in meno.",
+     "en": "At the Statale the CFU requirement does not change this calculation. From the second year, if you are on schedule and have 90% of the CFU by 30 September, you pay €500 less."
+    },
+    {
+     "it": "I corsi interamente online costano 500 o 900 € in più.",
+     "en": "Fully online courses cost €500 or €900 more."
+    }
+   ],
+   "fonti": [
+    {
+     "titolo": {
+      "it": "Tasse dell'anno in corso",
+      "en": "Current year fees"
+     },
+     "ente": "Università degli Studi di Milano",
+     "indirizzo": "https://www.unimi.it/it/studiare/frequentare-un-corso-di-laurea/come-e-quanto-pagare/tasse-anno-corrente"
+    },
+    {
+     "titolo": {
+      "it": "Regolamento tasse 2026/27 (in inglese)",
+      "en": "Fee regulations 2026/27 (in English)"
+     },
+     "ente": "Università degli Studi di Milano",
+     "indirizzo": "https://www.unimi.it/sites/default/files/regolamenti/Regolamento%20tasse%20e%20contributi%202026_2027_EN.pdf"
+    }
+   ],
+   "fissi": [
+    {
+     "tratti": [
+      {"fino": 26887.93, "base": 146},
+      {"fino": 53755.88, "base": 176},
+      {"base": 206}
+     ],
+     "senzaIsee": 206
+    }
+   ],
+   "aree": [
+    {
+     "nome": "A",
+     "contributo": [
+      {
+       "inTempo": true,
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 38000, "oltre": 25000, "perc": 3},
+        {"fino": 80000, "base": 390, "oltre": 38000, "perc": 6.7},
+        {"base": 3204}
+       ],
+       "senzaIsee": 3204,
+       "fattore": 1
+      },
+      {
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 38000, "oltre": 25000, "perc": 3},
+        {"fino": 80000, "base": 390, "oltre": 38000, "perc": 6.7},
+        {"base": 3204}
+       ],
+       "senzaIsee": 3204,
+       "fattore": 1.5,
+       "minimo": 200
+      }
+     ]
+    },
+    {
+     "nome": "B",
+     "contributo": [
+      {
+       "inTempo": true,
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 38000, "oltre": 25000, "perc": 3},
+        {"fino": 80000, "base": 390, "oltre": 38000, "perc": 6.7},
+        {"base": 3204}
+       ],
+       "senzaIsee": 3204,
+       "fattore": 1.28
+      },
+      {
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 38000, "oltre": 25000, "perc": 3},
+        {"fino": 80000, "base": 390, "oltre": 38000, "perc": 6.7},
+        {"base": 3204}
+       ],
+       "senzaIsee": 3204,
+       "fattore": 1.92,
+       "minimo": 200
+      }
+     ]
+    }
+   ]
+  },
+  "unimib.it": {
+   "scadenzaIsee": {
+    "it": "ISEE: entro il 13 novembre 2026. Dopo c'è una penale: 10% (minimo 50 €) fino al 31 dicembre 2026, poi 25% (minimo 300 €).",
+    "en": "ISEE: by 13 November 2026. After that there is a penalty: 10% (at least €50) until 31 December 2026, then 25% (at least €300)."
+   },
+   "note": [
+    {
+     "it": "Area A: economia, statistica, giurisprudenza, psicologia e sociologia. Area B: formazione, medicina, professioni sanitarie e scienze.",
+     "en": "Area A: economics, statistics, law, psychology and sociology. Area B: education, medicine, health professions and science."
+    },
+    {
+     "it": "Con almeno l'87% dei CFU previsti la riduzione per merito sale dal 13% al 20%.",
+     "en": "With at least 87% of the expected CFU the merit reduction goes from 13% to 20%."
+    }
+   ],
+   "fonti": [
+    {
+     "titolo": {
+      "it": "Contribuzione studentesca",
+      "en": "Student fees"
+     },
+     "ente": "Università di Milano-Bicocca",
+     "indirizzo": "https://www.unimib.it/studiare/servizi-studenti-e-laureati/segreterie/immatricolazione/contribuzione-studentesca"
+    },
+    {
+     "titolo": {
+      "it": "Regolamento contribuzione 2026/27",
+      "en": "Fee regulations 2026/27"
+     },
+     "ente": "Università di Milano-Bicocca",
+     "indirizzo": "https://www.unimib.it/sites/default/files/2026-06/Regolamento%20in%20materia%20di%20contribuzione%20universitaria%202026_2027.pdf"
+    }
+   ],
+   "fissi": [
+    {
+     "tratti": [
+      {"fino": 26887.93, "base": 146},
+      {"fino": 53775.86, "base": 176},
+      {"base": 206}
+     ],
+     "senzaIsee": 206
+    }
+   ],
+   "aree": [
+    {
+     "nome": "A",
+     "contributo": [
+      {
+       "inTempo": true,
+       "cfu": true,
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 30500, "quadrato": 0.5937, "rampaDa": 30000, "rampaSu": 500},
+        {"fino": 76000, "quadrato": 0.5937, "massimo": 3429},
+        {"base": 3429}
+       ],
+       "senzaIsee": 3429,
+       "fattore": 0.87,
+       "azzeraSotto": 5
+      },
+      {
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 30500, "quadrato": 0.5937, "rampaDa": 30000, "rampaSu": 500},
+        {"fino": 76000, "quadrato": 0.5937, "massimo": 3429},
+        {"base": 3429}
+       ],
+       "senzaIsee": 3429,
+       "minimo": 200
+      }
+     ]
+    },
+    {
+     "nome": "B",
+     "contributo": [
+      {
+       "inTempo": true,
+       "cfu": true,
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 30500, "quadrato": 0.7125, "rampaDa": 30000, "rampaSu": 500},
+        {"fino": 76000, "quadrato": 0.7125, "massimo": 4115},
+        {"base": 4115}
+       ],
+       "senzaIsee": 4115,
+       "fattore": 0.87,
+       "azzeraSotto": 5
+      },
+      {
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 30500, "quadrato": 0.7125, "rampaDa": 30000, "rampaSu": 500},
+        {"fino": 76000, "quadrato": 0.7125, "massimo": 4115},
+        {"base": 4115}
+       ],
+       "senzaIsee": 4115,
+       "minimo": 200
+      }
+     ]
+    }
+   ]
+  },
+  "polimi.it": {
+   "scadenzaIsee": {
+    "it": "ISEE: per la seconda rata ne serve uno del 2027, da presentare fra il 12 gennaio e il 24 marzo 2027.",
+    "en": "ISEE: the second instalment needs a 2027 one, to be submitted between 12 January and 24 March 2027."
+   },
+   "note": [
+    {
+     "it": "Il calcolo vale per un piano di studi da 46 a 74 CFU. Fino a 32 CFU si paga il 50%, da 33 a 45 il 75%, da 75 a 80 il 130%.",
+     "en": "The calculation is for a study plan of 46 to 74 CFU. Up to 32 CFU you pay 50%, from 33 to 45 75%, from 75 to 80 130%."
+    },
+    {
+     "it": "La laurea online ha un contributo a parte.",
+     "en": "The online degree has a separate fee."
+    }
+   ],
+   "fonti": [
+    {
+     "titolo": {
+      "it": "Tasse universitarie",
+      "en": "University fees"
+     },
+     "ente": "Politecnico di Milano",
+     "indirizzo": "https://www.polimi.it/studenti/tasse-universitarie"
+    },
+    {
+     "titolo": {
+      "it": "Regolamento contribuzione 2026/27",
+      "en": "Fee regulations 2026/27"
+     },
+     "ente": "Politecnico di Milano",
+     "indirizzo": "https://www.normativa.polimi.it/fileadmin/user_upload/regolamenti/studenti/D.r._regolamento_contribuzione_studentesca_2026-2027.pdf"
+    }
+   ],
+   "fissi": [
+    {
+     "tratti": [
+      {"fino": 26887.93, "base": 157.04},
+      {"fino": 53775.86, "base": 187.04},
+      {"base": 217.04}
+     ],
+     "senzaIsee": 217.04
+    }
+   ],
+   "aree": [
+    {
+     "nome": "",
+     "contributo": [
+      {
+       "inTempo": true,
+       "cfu": true,
+       "tronca": true,
+       "senzaIsee": 3726,
+       "tratti": [
+        {"fino": 22000},
+        {"fino": 24000, "oltre": 22000, "diviso": 12.987},
+        {"fino": 26000, "base": 154, "oltre": 24000, "diviso": 6.6445},
+        {"fino": 30000, "base": 455, "oltre": 26000, "diviso": 6.4935},
+        {"fino": 31000, "base": 1474},
+        {"fino": 40000, "base": 1788},
+        {"fino": 51000, "base": 2109},
+        {"fino": 63000, "base": 2436},
+        {"fino": 75000, "base": 2763},
+        {"fino": 95000, "base": 3189},
+        {"base": 3726}
+       ]
+      },
+      {
+       "cfu": true,
+       "tronca": true,
+       "minimo": 200,
+       "senzaIsee": 3726,
+       "tratti": [
+        {"fino": 22000},
+        {"fino": 24000, "oltre": 22000, "diviso": 12.987, "per": 1.5},
+        {"fino": 26000, "base": 154, "oltre": 24000, "diviso": 6.6445, "per": 1.5},
+        {"fino": 30000, "base": 455, "oltre": 26000, "diviso": 6.4935, "per": 1.5, "massimo": 1474},
+        {"fino": 31000, "base": 1474},
+        {"fino": 40000, "base": 1788},
+        {"fino": 51000, "base": 2109},
+        {"fino": 63000, "base": 2436},
+        {"fino": 75000, "base": 2763},
+        {"fino": 95000, "base": 3189},
+        {"base": 3726}
+       ]
+      },
+      {
+       "tratti": [
+        {"fino": 23120, "base": 723},
+        {"fino": 27000, "base": 1142},
+        {"fino": 31000, "base": 1474},
+        {"fino": 40000, "base": 1788},
+        {"fino": 51000, "base": 2109},
+        {"fino": 63000, "base": 2436},
+        {"fino": 75000, "base": 2763},
+        {"fino": 95000, "base": 3189},
+        {"base": 3726}
+       ],
+       "senzaIsee": 3726
+      }
+     ]
+    }
+   ],
+   "arrotondaIsee": true
+  },
+  "unibo.it": {
+   "scadenzaIsee": {
+    "it": "ISEE: entro il 30 ottobre 2026, oppure entro il 16 novembre 2026 con 100 € di mora.",
+    "en": "ISEE: by 30 October 2026, or by 16 November 2026 with a €100 late fee."
+   },
+   "note": [
+    {
+     "it": "Alcuni corsi hanno un massimo più alto, per esempio Odontoiatria e molti corsi in inglese: controlla la tabella dei massimi.",
+     "en": "Some courses have a higher maximum, for example Dentistry and many courses in English: check the table of maximums."
+    }
+   ],
+   "fonti": [
+    {
+     "titolo": {
+      "it": "Tasse ed esenzioni",
+      "en": "Fees and exemptions"
+     },
+     "ente": "Università di Bologna",
+     "indirizzo": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    },
+    {
+     "titolo": {
+      "it": "Sistema di calcolo 2026/27",
+      "en": "Calculation method 2026/27"
+     },
+     "ente": "Università di Bologna",
+     "indirizzo": "https://www.unibo.it/it/allegati/sistema-di-calcolo-delle-tasse-a-a-2026-27/@@download/file/Sistema-di-calcolo-delle-tasse-anno-accademico-2026-2027.pdf"
+    },
+    {
+     "titolo": {
+      "it": "Importi massimi per corso 2026/27",
+      "en": "Maximum amounts by course 2026/27"
+     },
+     "ente": "Università di Bologna",
+     "indirizzo": "https://www.unibo.it/it/allegati/Tabellaimportimassimi2627.pdf/@@download/file/Tabella%20importi%20massimi%202026-2027.pdf"
+    }
+   ],
+   "fissi": [
+    {
+     "tratti": [
+      {"base": 157.04}
+     ],
+     "senzaIsee": 157.04
+    }
+   ],
+   "aree": [
+    {
+     "nome": "",
+     "contributo": [
+      {
+       "inTempo": true,
+       "cfu": true,
+       "tratti": [
+        {"fino": 27000},
+        {"fino": 33000, "oltre": 23000, "perc": 9},
+        {"fino": 45000, "oltre": 13000, "perc": 4.5},
+        {"fino": 55000, "base": 1440, "oltre": 45000, "perc": 4.29},
+        {"fino": 60000, "base": 1869, "oltre": 55000, "perc": 19},
+        {"fino": 70000, "oltre": 13000, "perc": 6},
+        {"oltre": 13000, "perc": 7}
+       ],
+       "senzaIsee": 9999
+      },
+      {
+       "inTempo": true,
+       "tratti": [
+        {"fino": 27000},
+        {"fino": 33000, "oltre": 23000, "perc": 9},
+        {"fino": 45000, "oltre": 13000, "perc": 4.5},
+        {"fino": 55000, "base": 1440, "oltre": 45000, "perc": 4.29},
+        {"fino": 60000, "base": 1869, "oltre": 55000, "perc": 19},
+        {"fino": 70000, "oltre": 13000, "perc": 6},
+        {"oltre": 13000, "perc": 7}
+       ],
+       "piu": 700,
+       "senzaIsee": 9999
+      },
+      {
+       "cfu": true,
+       "minimo": 200,
+       "senzaIsee": 9999,
+       "tratti": [
+        {"fino": 13000, "base": 200},
+        {"fino": 30000, "oltre": 13000, "perc": 10.5},
+        {"base": 9999}
+       ]
+      },
+      {
+       "tratti": [
+        {"base": 9999}
+       ],
+       "senzaIsee": 9999
+      }
+     ]
+    }
+   ],
+   "massimi": {
+    "TRIENNALE": 2040,
+    "MAGISTRALE": 2550,
+    "CICLO_UNICO": 2244
+   }
+  },
+  "uniud.it": {
+   "scadenzaIsee": {
+    "it": "Serve la domanda sul sito ARDiS entro il 5 ottobre 2026, o in ritardo all'ateneo entro il 15 gennaio 2027: l'ISEE da solo non basta.",
+    "en": "You must apply on the ARDiS website by 5 October 2026, or late to the university by 15 January 2027: the ISEE alone is not enough."
+   },
+   "note": [
+    {
+     "it": "Chi si immatricola per la prima volta con 100/100 alla maturità paga fino a 300 € in meno.",
+     "en": "First-time students with a 100/100 high school diploma pay up to €300 less."
+    }
+   ],
+   "fonti": [
+    {
+     "titolo": {
+      "it": "Tasse, riduzioni ed esoneri",
+      "en": "Fees, reductions and exemptions"
+     },
+     "ente": "Università di Udine",
+     "indirizzo": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri"
+    },
+    {
+     "titolo": {
+      "it": "Avviso tasse 2026/27",
+      "en": "Fee notice 2026/27"
+     },
+     "ente": "Università di Udine",
+     "indirizzo": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri/allegati/avviso_aggiuntivo_2026-27/@@download/file/avviso_aggiuntivo_2026-27_IS-pub26.11.15.pdf"
+    }
+   ],
+   "fissi": [
+    {
+     "inTempo": true,
+     "cfu": true,
+     "senzaIsee": 176,
+     "tratti": [
+      {"fino": 28339.88, "base": 136},
+      {"fino": 56679.76, "base": 156},
+      {"base": 176}
+     ]
+    },
+    {
+     "inTempo": true,
+     "tratti": [
+      {"base": 176}
+     ],
+     "senzaIsee": 176
+    },
+    {
+     "cfu": true,
+     "tratti": [
+      {"fino": 30000, "base": 156},
+      {"base": 176}
+     ],
+     "senzaIsee": 176
+    },
+    {
+     "tratti": [
+      {"base": 176}
+     ],
+     "senzaIsee": 176
+    }
+   ],
+   "aree": [
+    {
+     "nome": "",
+     "contributo": [
+      {
+       "inTempo": true,
+       "cfu": true,
+       "senzaIsee": 1900,
+       "tratti": [
+        {"fino": 30000},
+        {"fino": 31000, "base": 800},
+        {"fino": 32000, "base": 810},
+        {"fino": 33000, "base": 820},
+        {"fino": 34000, "base": 830},
+        {"fino": 35000, "base": 840},
+        {"fino": 36000, "base": 1050},
+        {"fino": 37000, "base": 1060},
+        {"fino": 38000, "base": 1070},
+        {"fino": 39000, "base": 1080},
+        {"fino": 40000, "base": 1090},
+        {"fino": 41000, "base": 1350},
+        {"fino": 42000, "base": 1360},
+        {"fino": 43000, "base": 1370},
+        {"fino": 44000, "base": 1380},
+        {"fino": 45000, "base": 1390},
+        {"fino": 46000, "base": 1400},
+        {"fino": 47000, "base": 1410},
+        {"fino": 48000, "base": 1420},
+        {"fino": 49000, "base": 1430},
+        {"fino": 50000, "base": 1440},
+        {"fino": 51000, "base": 1625},
+        {"fino": 52000, "base": 1625},
+        {"fino": 53000, "base": 1625},
+        {"fino": 60000, "base": 1650},
+        {"base": 1900}
+       ]
+      },
+      {
+       "inTempo": true,
+       "tratti": [
+        {"base": 1900}
+       ],
+       "senzaIsee": 1900
+      },
+      {
+       "cfu": true,
+       "tratti": [
+        {"fino": 30000, "base": 300},
+        {"base": 2000}
+       ],
+       "senzaIsee": 2000
+      },
+      {
+       "tratti": [
+        {"base": 2000}
+       ],
+       "senzaIsee": 2000
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

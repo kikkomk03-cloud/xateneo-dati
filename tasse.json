@@ -1,42 +1,24 @@
 {
  "formato": 1,
- "versione": 2026121601,
+ "versione": 2026121603,
  "anno": "2026/27",
  "vecchiDal": "2027-08-01",
  "atenei": {
   "unimi.it": {
-   "scadenzaIsee": {
-    "it": "ISEE: entro il 10 ottobre 2026, oppure entro il 31 dicembre 2026 con 250 € in più. Al primo anno di magistrale i 250 € non si pagano.",
-    "en": "ISEE: by 10 October 2026, or by 31 December 2026 for an extra €250. First-year Master's students do not pay the €250."
-   },
+   "scadenzaIsee": {"it": "ISEE: entro il 10 ottobre 2026, oppure entro il 31 dicembre 2026 con 250 € in più. Al primo anno di magistrale i 250 € non si pagano.", "en": "ISEE: by 10 October 2026, or by 31 December 2026 for an extra €250. First-year Master's students do not pay the €250.", "es": "ISEE: antes del 10 de octubre de 2026, o antes del 31 de diciembre de 2026 con 250 € más. En el primer año de magistrale no se pagan los 250 €.", "fr": "ISEE : avant le 10 octobre 2026, ou avant le 31 décembre 2026 avec 250 € de plus. En première année de magistrale, les 250 € ne sont pas dus.", "de": "ISEE: bis 10. Oktober 2026 oder bis 31. Dezember 2026 mit 250 € Aufschlag. Im ersten Jahr der Magistrale entfallen die 250 €."},
    "note": [
-    {
-     "it": "Area A: giurisprudenza, filosofia, lettere, storia, beni culturali e molti corsi di scienze politiche. Area B: corsi scientifici, sanitari, agrari e diversi corsi di economia, lingue e comunicazione. L'elenco completo è nel regolamento.",
-     "en": "Area A: law, philosophy, literature, history, cultural heritage and many political science courses. Area B: science, health and agriculture courses and several economics, language and communication courses. The full list is in the regulations."
-    },
-    {
-     "it": "Alla Statale il requisito dei CFU non cambia questo calcolo. Dal secondo anno, se sei in corso e hai il 90% dei CFU entro il 30 settembre, paghi 500 € in meno.",
-     "en": "At the Statale the CFU requirement does not change this calculation. From the second year, if you are on schedule and have 90% of the CFU by 30 September, you pay €500 less."
-    },
-    {
-     "it": "I corsi interamente online costano 500 o 900 € in più.",
-     "en": "Fully online courses cost €500 or €900 more."
-    }
+    {"it": "Area A: giurisprudenza, filosofia, lettere, storia, beni culturali e molti corsi di scienze politiche. Area B: corsi scientifici, sanitari, agrari e diversi corsi di economia, lingue e comunicazione. L'elenco completo è nel regolamento.", "en": "Area A: law, philosophy, literature, history, cultural heritage and many political science courses. Area B: science, health and agriculture courses and several economics, language and communication courses. The full list is in the regulations.", "es": "Área A: derecho, filosofía, letras, historia, patrimonio cultural y muchas carreras de ciencias políticas. Área B: carreras científicas, sanitarias, agrarias y varias de economía, idiomas y comunicación. La lista completa está en el reglamento.", "fr": "Domaine A : droit, philosophie, lettres, histoire, patrimoine culturel et beaucoup de formations de sciences politiques. Domaine B : formations scientifiques, de santé, agricoles et plusieurs d'économie, langues et communication. La liste complète est dans le règlement.", "de": "Bereich A: Jura, Philosophie, Literatur, Geschichte, Kulturgüter und viele politikwissenschaftliche Studiengänge. Bereich B: Naturwissenschaften, Gesundheit, Agrarwissenschaften und mehrere Studiengänge in Wirtschaft, Sprachen und Kommunikation. Die ganze Liste steht in der Ordnung."},
+    {"it": "Alla Statale il requisito dei CFU non cambia questo calcolo. Dal secondo anno, se sei in corso e hai il 90% dei CFU entro il 30 settembre, paghi 500 € in meno.", "en": "At the Statale the CFU requirement does not change this calculation. From the second year, if you are on schedule and have 90% of the CFU by 30 September, you pay €500 less.", "es": "En la Statale el requisito de los CFU no cambia este cálculo. Desde el segundo año, si vas al día y tienes el 90% de los CFU antes del 30 de septiembre, pagas 500 € menos.", "fr": "À la Statale, la condition des CFU ne change pas ce calcul. Dès la deuxième année, si tu es dans les temps et as 90 % des CFU au 30 septembre, tu paies 500 € de moins.", "de": "An der Statale ändert die CFU-Voraussetzung diese Berechnung nicht. Ab dem zweiten Jahr zahlst du 500 € weniger, wenn du in der Regelzeit bist und bis 30. September 90 % der CFU hast."},
+    {"it": "I corsi interamente online costano 500 o 900 € in più.", "en": "Fully online courses cost €500 or €900 more.", "es": "Las carreras totalmente en línea cuestan 500 o 900 € más.", "fr": "Les formations entièrement en ligne coûtent 500 ou 900 € de plus.", "de": "Reine Online-Studiengänge kosten 500 oder 900 € mehr."}
    ],
    "fonti": [
     {
-     "titolo": {
-      "it": "Tasse dell'anno in corso",
-      "en": "Current year fees"
-     },
+     "titolo": {"it": "Tasse dell'anno in corso", "en": "Current year fees", "es": "Tasas del año en curso", "fr": "Frais de l'année en cours", "de": "Gebühren des laufenden Jahres"},
      "ente": "Università degli Studi di Milano",
      "indirizzo": "https://www.unimi.it/it/studiare/frequentare-un-corso-di-laurea/come-e-quanto-pagare/tasse-anno-corrente"
     },
     {
-     "titolo": {
-      "it": "Regolamento tasse 2026/27 (in inglese)",
-      "en": "Fee regulations 2026/27 (in English)"
-     },
+     "titolo": {"it": "Regolamento tasse 2026/27 (in inglese)", "en": "Fee regulations 2026/27 (in English)", "es": "Reglamento de tasas 2026/27 (en inglés)", "fr": "Règlement des frais 2026/27 (en anglais)", "de": "Gebührenordnung 2026/27 (auf Englisch)"},
      "ente": "Università degli Studi di Milano",
      "indirizzo": "https://www.unimi.it/sites/default/files/regolamenti/Regolamento%20tasse%20e%20contributi%202026_2027_EN.pdf"
     }
@@ -106,37 +88,67 @@
       }
      ]
     }
+   ],
+   "scadenze": [
+    {
+     "id": "piano-2027a",
+     "data": "2026-12-17",
+     "titolo": {"it": "Piano di studi: ultimo giorno", "en": "Study plan: last day", "es": "Plan de estudios: último día", "fr": "Plan d'études : dernier jour", "de": "Studienplan: letzter Tag"},
+     "nota": {"it": "Termine prorogato per quasi tutti i corsi. Chimica e tecnologia farmaceutiche, Veterinaria e i corsi sugli animali: dal 2 al 27 febbraio 2027.", "en": "Extended deadline for almost all courses. Pharmaceutical chemistry and technology, Veterinary medicine and the animal courses: 2 to 27 February 2027.", "es": "Plazo ampliado para casi todas las carreras. Química y tecnología farmacéuticas, Veterinaria y las carreras sobre animales: del 2 al 27 de febrero de 2027.", "fr": "Délai prolongé pour presque toutes les formations. Chimie et technologie pharmaceutiques, médecine vétérinaire et formations sur les animaux : du 2 au 27 février 2027.", "de": "Verlängerte Frist für fast alle Studiengänge. Pharmazeutische Chemie und Technologie, Tiermedizin und Studiengänge zu Tieren: 2. bis 27. Februar 2027."},
+     "per": "dopoPrimo",
+     "modello": "piano",
+     "tipi": [
+      "TRIENNALE",
+      "CICLO_UNICO"
+     ],
+     "fonte": "https://www.unimi.it/it/studiare/frequentare-un-corso-di-laurea/seguire-il-percorso-di-studi/piano-studi"
+    },
+    {
+     "id": "isee-2627",
+     "data": "2026-12-31",
+     "titolo": {"it": "ISEE: ultimo giorno per la riduzione", "en": "ISEE: last day for the reduction", "es": "ISEE: último día para la reducción", "fr": "ISEE : dernier jour pour la réduction", "de": "ISEE: letzter Tag für die Ermäßigung"},
+     "nota": {"it": "Con 250 € in più, tranne al primo anno di magistrale. Dopo paghi l'importo massimo.", "en": "With €250 extra, except in the first year of a Master's. After this you pay the maximum.", "es": "Con 250 € más, salvo en el primer año de magistrale. Después pagas el importe máximo.", "fr": "Avec 250 € de plus, sauf en première année de magistrale. Ensuite, tu paies le montant maximal.", "de": "Mit 250 € Aufschlag, außer im ersten Jahr der Magistrale. Danach zahlst du den Höchstbetrag."},
+     "per": "isee",
+     "modello": "isee",
+     "fonte": "https://www.unimi.it/it/studiare/frequentare-un-corso-di-laurea/come-e-quanto-pagare/tasse-anno-corrente"
+    },
+    {
+     "id": "rata2-2627",
+     "data": "2027-02-02",
+     "titolo": {"it": "Seconda rata delle tasse", "en": "Second fee instalment", "es": "Segundo plazo de las tasas", "fr": "Deuxième versement des frais", "de": "Zweite Gebührenrate"},
+     "nota": {"it": "Per chi si è iscritto entro il 30 novembre 2026. L'importo, se dovuto, è nella tua area riservata.", "en": "For those who enrolled by 30 November 2026. The amount, if any, is in your student account.", "es": "Para quien se inscribió antes del 30 de noviembre de 2026. El importe, si corresponde, está en tu área personal.", "fr": "Pour ceux qui se sont inscrits avant le 30 novembre 2026. Le montant, s'il est dû, est dans ton espace personnel.", "de": "Für alle, die sich bis 30. November 2026 eingeschrieben haben. Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.unimi.it/sites/default/files/regolamenti/Regolamento%20tasse%20e%20contributi%202026_2027_EN.pdf"
+    },
+    {
+     "id": "piano-2027b",
+     "data": "2027-02-27",
+     "titolo": {"it": "Piano di studi: ultimo giorno", "en": "Study plan: last day", "es": "Plan de estudios: último día", "fr": "Plan d'études : dernier jour", "de": "Studienplan: letzter Tag"},
+     "nota": {"it": "Si presenta dal 2 febbraio. Pochi corsi hanno date diverse: controlla la pagina ufficiale.", "en": "You can submit it from 2 February. A few courses have different dates: check the official page.", "es": "Se presenta desde el 2 de febrero. Pocas carreras tienen fechas distintas: comprueba la página oficial.", "fr": "À présenter à partir du 2 février. Quelques formations ont d'autres dates : vérifie la page officielle.", "de": "Abgabe ab 2. Februar. Wenige Studiengänge haben andere Termine: Prüfe die offizielle Seite."},
+     "per": "tutti",
+     "modello": "piano",
+     "tipi": [
+      "MAGISTRALE"
+     ],
+     "fonte": "https://www.unimi.it/it/studiare/frequentare-un-corso-di-laurea/seguire-il-percorso-di-studi/piano-studi"
+    }
    ]
   },
   "unimib.it": {
-   "scadenzaIsee": {
-    "it": "ISEE: entro il 13 novembre 2026. Dopo c'è una penale: 10% (minimo 50 €) fino al 31 dicembre 2026, poi 25% (minimo 300 €).",
-    "en": "ISEE: by 13 November 2026. After that there is a penalty: 10% (at least €50) until 31 December 2026, then 25% (at least €300)."
-   },
+   "scadenzaIsee": {"it": "ISEE: entro il 13 novembre 2026. Dopo c'è una penale: 10% (minimo 50 €) fino al 31 dicembre 2026, poi 25% (minimo 300 €).", "en": "ISEE: by 13 November 2026. After that there is a penalty: 10% (at least €50) until 31 December 2026, then 25% (at least €300).", "es": "ISEE: antes del 13 de noviembre de 2026. Después hay un recargo: 10% (mínimo 50 €) hasta el 31 de diciembre de 2026, luego 25% (mínimo 300 €).", "fr": "ISEE : avant le 13 novembre 2026. Ensuite, une pénalité s'applique : 10 % (minimum 50 €) jusqu'au 31 décembre 2026, puis 25 % (minimum 300 €).", "de": "ISEE: bis 13. November 2026. Danach gibt es einen Zuschlag: 10 % (mindestens 50 €) bis 31. Dezember 2026, dann 25 % (mindestens 300 €)."},
    "note": [
-    {
-     "it": "Area A: economia, statistica, giurisprudenza, psicologia e sociologia. Area B: formazione, medicina, professioni sanitarie e scienze.",
-     "en": "Area A: economics, statistics, law, psychology and sociology. Area B: education, medicine, health professions and science."
-    },
-    {
-     "it": "Con almeno l'87% dei CFU previsti la riduzione per merito sale dal 13% al 20%.",
-     "en": "With at least 87% of the expected CFU the merit reduction goes from 13% to 20%."
-    }
+    {"it": "Area A: economia, statistica, giurisprudenza, psicologia e sociologia. Area B: formazione, medicina, professioni sanitarie e scienze.", "en": "Area A: economics, statistics, law, psychology and sociology. Area B: education, medicine, health professions and science.", "es": "Área A: economía, estadística, derecho, psicología y sociología. Área B: educación, medicina, profesiones sanitarias y ciencias.", "fr": "Domaine A : économie, statistique, droit, psychologie et sociologie. Domaine B : sciences de l'éducation, médecine, professions de santé et sciences.", "de": "Bereich A: Wirtschaft, Statistik, Jura, Psychologie und Soziologie. Bereich B: Bildungswissenschaften, Medizin, Gesundheitsberufe und Naturwissenschaften."},
+    {"it": "Con almeno l'87% dei CFU previsti la riduzione per merito sale dal 13% al 20%.", "en": "With at least 87% of the expected CFU the merit reduction goes from 13% to 20%.", "es": "Con al menos el 87% de los CFU previstos, la reducción por mérito sube del 13% al 20%.", "fr": "Avec au moins 87 % des CFU prévus, la réduction au mérite passe de 13 % à 20 %.", "de": "Mit mindestens 87 % der vorgesehenen CFU steigt die Leistungsermäßigung von 13 % auf 20 %."}
    ],
    "fonti": [
     {
-     "titolo": {
-      "it": "Contribuzione studentesca",
-      "en": "Student fees"
-     },
+     "titolo": {"it": "Contribuzione studentesca", "en": "Student fees", "es": "Tasas estudiantiles", "fr": "Frais de scolarité", "de": "Studiengebühren"},
      "ente": "Università di Milano-Bicocca",
      "indirizzo": "https://www.unimib.it/studiare/servizi-studenti-e-laureati/segreterie/immatricolazione/contribuzione-studentesca"
     },
     {
-     "titolo": {
-      "it": "Regolamento contribuzione 2026/27",
-      "en": "Fee regulations 2026/27"
-     },
+     "titolo": {"it": "Regolamento contribuzione 2026/27", "en": "Fee regulations 2026/27", "es": "Reglamento de tasas 2026/27", "fr": "Règlement des frais 2026/27", "de": "Gebührenordnung 2026/27"},
      "ente": "Università di Milano-Bicocca",
      "indirizzo": "https://www.unimib.it/sites/default/files/2026-06/Regolamento%20in%20materia%20di%20contribuzione%20universitaria%202026_2027.pdf"
     }
@@ -208,37 +220,51 @@
       }
      ]
     }
+   ],
+   "scadenze": [
+    {
+     "id": "isee-2627",
+     "data": "2026-12-31",
+     "titolo": {"it": "ISEE: ultimo giorno con la penale più bassa", "en": "ISEE: last day with the lower penalty", "es": "ISEE: último día con el recargo más bajo", "fr": "ISEE : dernier jour avec la pénalité la plus basse", "de": "ISEE: letzter Tag mit dem niedrigeren Zuschlag"},
+     "nota": {"it": "Penale del 10%, minimo 50 €. Dal 2027 sale al 25%, minimo 300 €.", "en": "10% penalty, at least €50. From 2027 it rises to 25%, at least €300.", "es": "Recargo del 10%, mínimo 50 €. Desde 2027 sube al 25%, mínimo 300 €.", "fr": "Pénalité de 10 %, minimum 50 €. À partir de 2027, elle passe à 25 %, minimum 300 €.", "de": "Zuschlag von 10 %, mindestens 50 €. Ab 2027 steigt er auf 25 %, mindestens 300 €."},
+     "per": "isee",
+     "modello": "isee",
+     "fonte": "https://www.unimib.it/studiare/servizi-studenti-e-laureati/segreterie/immatricolazione/contribuzione-studentesca"
+    },
+    {
+     "id": "rata2-2627",
+     "data": "2027-01-15",
+     "titolo": {"it": "Seconda rata delle tasse", "en": "Second fee instalment", "es": "Segundo plazo de las tasas", "fr": "Deuxième versement des frais", "de": "Zweite Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è nella tua area riservata.", "en": "The amount, if any, is in your student account.", "es": "El importe, si corresponde, está en tu área personal.", "fr": "Le montant, s'il est dû, est dans ton espace personnel.", "de": "Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.unimib.it/studiare/servizi-studenti-e-laureati/segreterie/immatricolazione/contribuzione-studentesca"
+    },
+    {
+     "id": "rata3-2627",
+     "data": "2027-05-14",
+     "titolo": {"it": "Terza rata delle tasse", "en": "Third fee instalment", "es": "Tercer plazo de las tasas", "fr": "Troisième versement des frais", "de": "Dritte Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è nella tua area riservata.", "en": "The amount, if any, is in your student account.", "es": "El importe, si corresponde, está en tu área personal.", "fr": "Le montant, s'il est dû, est dans ton espace personnel.", "de": "Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.unimib.it/studiare/servizi-studenti-e-laureati/segreterie/immatricolazione/contribuzione-studentesca"
+    }
    ]
   },
   "polimi.it": {
-   "scadenzaIsee": {
-    "it": "ISEE: per la seconda rata ne serve uno del 2027, da presentare fra il 12 gennaio e il 24 marzo 2027.",
-    "en": "ISEE: the second instalment needs a 2027 one, to be submitted between 12 January and 24 March 2027."
-   },
+   "scadenzaIsee": {"it": "ISEE: per la seconda rata ne serve uno del 2027, da presentare fra il 12 gennaio e il 24 marzo 2027.", "en": "ISEE: the second instalment needs a 2027 one, to be submitted between 12 January and 24 March 2027.", "es": "ISEE: para el segundo plazo hace falta uno de 2027, que se presenta entre el 12 de enero y el 24 de marzo de 2027.", "fr": "ISEE : pour le deuxième versement, il en faut un de 2027, à présenter entre le 12 janvier et le 24 mars 2027.", "de": "ISEE: Für die zweite Rate brauchst du einen von 2027, einzureichen zwischen 12. Januar und 24. März 2027."},
    "note": [
-    {
-     "it": "Il calcolo vale per un piano di studi da 46 a 74 CFU. Fino a 32 CFU si paga il 50%, da 33 a 45 il 75%, da 75 a 80 il 130%.",
-     "en": "The calculation is for a study plan of 46 to 74 CFU. Up to 32 CFU you pay 50%, from 33 to 45 75%, from 75 to 80 130%."
-    },
-    {
-     "it": "La laurea online ha un contributo a parte.",
-     "en": "The online degree has a separate fee."
-    }
+    {"it": "Il calcolo vale per un piano di studi da 46 a 74 CFU. Fino a 32 CFU si paga il 50%, da 33 a 45 il 75%, da 75 a 80 il 130%.", "en": "The calculation is for a study plan of 46 to 74 CFU. Up to 32 CFU you pay 50%, from 33 to 45 75%, from 75 to 80 130%.", "es": "El cálculo vale para un plan de estudios de 46 a 74 CFU. Hasta 32 CFU se paga el 50%, de 33 a 45 el 75%, de 75 a 80 el 130%.", "fr": "Le calcul vaut pour un plan d'études de 46 à 74 CFU. Jusqu'à 32 CFU, on paie 50 %, de 33 à 45, 75 %, de 75 à 80, 130 %.", "de": "Die Berechnung gilt für einen Studienplan mit 46 bis 74 CFU. Bis 32 CFU zahlst du 50 %, von 33 bis 45 75 %, von 75 bis 80 130 %."},
+    {"it": "La laurea online ha un contributo a parte.", "en": "The online degree has a separate fee.", "es": "La carrera en línea tiene una tasa aparte.", "fr": "La formation en ligne a des frais à part.", "de": "Für den Online-Studiengang gilt eine eigene Gebühr."}
    ],
    "fonti": [
     {
-     "titolo": {
-      "it": "Tasse universitarie",
-      "en": "University fees"
-     },
+     "titolo": {"it": "Tasse universitarie", "en": "University fees", "es": "Tasas universitarias", "fr": "Frais universitaires", "de": "Universitätsgebühren"},
      "ente": "Politecnico di Milano",
      "indirizzo": "https://www.polimi.it/studenti/tasse-universitarie"
     },
     {
-     "titolo": {
-      "it": "Regolamento contribuzione 2026/27",
-      "en": "Fee regulations 2026/27"
-     },
+     "titolo": {"it": "Regolamento contribuzione 2026/27", "en": "Fee regulations 2026/27", "es": "Reglamento de tasas 2026/27", "fr": "Règlement des frais 2026/27", "de": "Gebührenordnung 2026/27"},
      "ente": "Politecnico di Milano",
      "indirizzo": "https://www.normativa.polimi.it/fileadmin/user_upload/regolamenti/studenti/D.r._regolamento_contribuzione_studentesca_2026-2027.pdf"
     }
@@ -312,41 +338,114 @@
      ]
     }
    ],
-   "arrotondaIsee": true
+   "arrotondaIsee": true,
+   "scadenze": [
+    {
+     "id": "laurea-t-mar27",
+     "data": "2027-02-12",
+     "titolo": {"it": "Iscrizione alla laurea di marzo", "en": "Registration for the March graduation session", "es": "Inscripción a la graduación de marzo", "fr": "Inscription au diplôme de mars", "de": "Anmeldung zum Abschluss im März"},
+     "nota": {"it": "Si apre il 12 gennaio. Gli esami vanno verbalizzati entro il 19 febbraio 2027.", "en": "Opens on 12 January. Exams must be recorded by 19 February 2027.", "es": "Se abre el 12 de enero. Los exámenes deben registrarse antes del 19 de febrero de 2027.", "fr": "Ouverture le 12 janvier. Les examens doivent être enregistrés avant le 19 février 2027.", "de": "Beginn am 12. Januar. Die Prüfungen müssen bis 19. Februar 2027 eingetragen sein."},
+     "per": "ultimoAnno",
+     "modello": "laurea",
+     "tipi": [
+      "TRIENNALE"
+     ],
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "piano-2627b",
+     "data": "2027-02-17",
+     "titolo": {"it": "Modifica facoltativa del piano di studi", "en": "Optional study plan change", "es": "Modificación opcional del plan de estudios", "fr": "Modification facultative du plan d'études", "de": "Freiwillige Änderung des Studienplans"},
+     "nota": {"it": "Termine per Architettura. Per Ingegneria e AUIC-Ingegneria è il 9 marzo 2027.", "en": "Deadline for Architecture. For Engineering and AUIC-Engineering it is 9 March 2027.", "es": "Plazo para Arquitectura. Para Ingeniería y AUIC-Ingeniería es el 9 de marzo de 2027.", "fr": "Date limite pour Architecture. Pour Ingénierie et AUIC-Ingénierie, c'est le 9 mars 2027.", "de": "Frist für Architektur. Für Ingenieurwesen und AUIC-Ingenieurwesen ist es der 9. März 2027."},
+     "per": "tutti",
+     "modello": "piano",
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "esame-mar27",
+     "data": "2027-02-19",
+     "titolo": {"it": "Ultimo esame per la laurea di marzo o aprile", "en": "Last exam for the March or April graduation", "es": "Último examen para la graduación de marzo o abril", "fr": "Dernier examen pour le diplôme de mars ou avril", "de": "Letzte Prüfung für den Abschluss im März oder April"},
+     "nota": {"it": "Termine per la verbalizzazione degli esami.", "en": "Deadline for recording exams.", "es": "Plazo para el registro de los exámenes.", "fr": "Date limite pour l'enregistrement des examens.", "de": "Frist für die Eintragung der Prüfungen."},
+     "per": "ultimoAnno",
+     "modello": "ultimoesame",
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "laurea-m-apr27",
+     "data": "2027-03-02",
+     "titolo": {"it": "Iscrizione alla laurea di aprile e deposito tesi", "en": "Registration for the April graduation and thesis upload", "es": "Inscripción a la graduación de abril y entrega de la tesis", "fr": "Inscription au diplôme d'avril et dépôt du mémoire", "de": "Anmeldung zum Abschluss im April und Abgabe der Arbeit"},
+     "nota": {"it": "Si apre il 4 febbraio 2027.", "en": "Opens on 4 February 2027.", "es": "Se abre el 4 de febrero de 2027.", "fr": "Ouverture le 4 février 2027.", "de": "Beginn am 4. Februar 2027."},
+     "per": "ultimoAnno",
+     "modello": "laurea",
+     "tipi": [
+      "MAGISTRALE",
+      "CICLO_UNICO"
+     ],
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "isee-2627",
+     "data": "2027-03-24",
+     "titolo": {"it": "ISEE 2027 e domanda di esonero", "en": "2027 ISEE and exemption application", "es": "ISEE 2027 y solicitud de exención", "fr": "ISEE 2027 et demande d'exonération", "de": "ISEE 2027 und Antrag auf Befreiung"},
+     "nota": {"it": "Serve un ISEE rilasciato nel 2027: si presenta dal 12 gennaio.", "en": "You need an ISEE issued in 2027: submit it from 12 January.", "es": "Hace falta un ISEE expedido en 2027: se presenta desde el 12 de enero.", "fr": "Il faut un ISEE délivré en 2027 : à présenter à partir du 12 janvier.", "de": "Du brauchst einen 2027 ausgestellten ISEE: einzureichen ab 12. Januar."},
+     "per": "isee",
+     "modello": "isee",
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "rata2-2627",
+     "data": "2027-05-26",
+     "titolo": {"it": "Seconda rata delle tasse", "en": "Second fee instalment", "es": "Segundo plazo de las tasas", "fr": "Deuxième versement des frais", "de": "Zweite Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è nella tua area riservata.", "en": "The amount, if any, is in your student account.", "es": "El importe, si corresponde, está en tu área personal.", "fr": "Le montant, s'il est dû, est dans ton espace personnel.", "de": "Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "laurea-m-lug27",
+     "data": "2027-06-24",
+     "titolo": {"it": "Iscrizione alla laurea di luglio e deposito tesi", "en": "Registration for the July graduation and thesis upload", "es": "Inscripción a la graduación de julio y entrega de la tesis", "fr": "Inscription au diplôme de juillet et dépôt du mémoire", "de": "Anmeldung zum Abschluss im Juli und Abgabe der Arbeit"},
+     "nota": {"it": "Si apre il 1° giugno. Gli esami vanno verbalizzati entro il 1° luglio 2027.", "en": "Opens on 1 June. Exams must be recorded by 1 July 2027.", "es": "Se abre el 1 de junio. Los exámenes deben registrarse antes del 1 de julio de 2027.", "fr": "Ouverture le 1er juin. Les examens doivent être enregistrés avant le 1er juillet 2027.", "de": "Beginn am 1. Juni. Die Prüfungen müssen bis 1. Juli 2027 eingetragen sein."},
+     "per": "ultimoAnno",
+     "modello": "laurea",
+     "tipi": [
+      "MAGISTRALE",
+      "CICLO_UNICO"
+     ],
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    },
+    {
+     "id": "laurea-t-lug27",
+     "data": "2027-07-01",
+     "titolo": {"it": "Iscrizione alla laurea di luglio", "en": "Registration for the July graduation session", "es": "Inscripción a la graduación de julio", "fr": "Inscription au diplôme de juillet", "de": "Anmeldung zum Abschluss im Juli"},
+     "nota": {"it": "Si apre il 17 giugno. Anche gli esami vanno verbalizzati entro il 1° luglio 2027.", "en": "Opens on 17 June. Exams must also be recorded by 1 July 2027.", "es": "Se abre el 17 de junio. También los exámenes deben registrarse antes del 1 de julio de 2027.", "fr": "Ouverture le 17 juin. Les examens aussi doivent être enregistrés avant le 1er juillet 2027.", "de": "Beginn am 17. Juni. Auch die Prüfungen müssen bis 1. Juli 2027 eingetragen sein."},
+     "per": "ultimoAnno",
+     "modello": "laurea",
+     "tipi": [
+      "TRIENNALE"
+     ],
+     "fonte": "https://www.polimi.it/fileadmin/user_upload/studenti/calendari-scadenze/Dettaglio_processi_calendario_a.a._2026-2027_-_SA_20.04.2026_agg_29.04.pdf"
+    }
+   ]
   },
   "unibo.it": {
-   "scadenzaIsee": {
-    "it": "ISEE: entro il 30 ottobre 2026, oppure entro il 16 novembre 2026 con 100 € di mora.",
-    "en": "ISEE: by 30 October 2026, or by 16 November 2026 with a €100 late fee."
-   },
+   "scadenzaIsee": {"it": "ISEE: entro il 30 ottobre 2026, oppure entro il 16 novembre 2026 con 100 € di mora.", "en": "ISEE: by 30 October 2026, or by 16 November 2026 with a €100 late fee.", "es": "ISEE: antes del 30 de octubre de 2026, o antes del 16 de noviembre de 2026 con 100 € de recargo.", "fr": "ISEE : avant le 30 octobre 2026, ou avant le 16 novembre 2026 avec 100 € de pénalité.", "de": "ISEE: bis 30. Oktober 2026 oder bis 16. November 2026 mit 100 € Zuschlag."},
    "note": [
-    {
-     "it": "Alcuni corsi hanno un massimo più alto, per esempio Odontoiatria e molti corsi in inglese: controlla la tabella dei massimi.",
-     "en": "Some courses have a higher maximum, for example Dentistry and many courses in English: check the table of maximums."
-    }
+    {"it": "Alcuni corsi hanno un massimo più alto, per esempio Odontoiatria e molti corsi in inglese: controlla la tabella dei massimi.", "en": "Some courses have a higher maximum, for example Dentistry and many courses in English: check the table of maximums.", "es": "Algunas carreras tienen un máximo más alto, por ejemplo Odontología y muchas carreras en inglés: comprueba la tabla de máximos.", "fr": "Certaines formations ont un maximum plus élevé, par exemple Odontologie et beaucoup de formations en anglais : vérifie le tableau des maximums.", "de": "Einige Studiengänge haben einen höheren Höchstbetrag, zum Beispiel Zahnmedizin und viele englischsprachige: Sieh in die Tabelle der Höchstbeträge."}
    ],
    "fonti": [
     {
-     "titolo": {
-      "it": "Tasse ed esenzioni",
-      "en": "Fees and exemptions"
-     },
+     "titolo": {"it": "Tasse ed esenzioni", "en": "Fees and exemptions", "es": "Tasas y exenciones", "fr": "Frais et exonérations", "de": "Gebühren und Befreiungen"},
      "ente": "Università di Bologna",
      "indirizzo": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
     },
     {
-     "titolo": {
-      "it": "Sistema di calcolo 2026/27",
-      "en": "Calculation method 2026/27"
-     },
+     "titolo": {"it": "Sistema di calcolo 2026/27", "en": "Calculation method 2026/27", "es": "Sistema de cálculo 2026/27", "fr": "Système de calcul 2026/27", "de": "Berechnungssystem 2026/27"},
      "ente": "Università di Bologna",
      "indirizzo": "https://www.unibo.it/it/allegati/sistema-di-calcolo-delle-tasse-a-a-2026-27/@@download/file/Sistema-di-calcolo-delle-tasse-anno-accademico-2026-2027.pdf"
     },
     {
-     "titolo": {
-      "it": "Importi massimi per corso 2026/27",
-      "en": "Maximum amounts by course 2026/27"
-     },
+     "titolo": {"it": "Importi massimi per corso 2026/27", "en": "Maximum amounts by course 2026/27", "es": "Importes máximos por carrera 2026/27", "fr": "Montants maximaux par formation 2026/27", "de": "Höchstbeträge je Studiengang 2026/27"},
      "ente": "Università di Bologna",
      "indirizzo": "https://www.unibo.it/it/allegati/Tabellaimportimassimi2627.pdf/@@download/file/Tabella%20importi%20massimi%202026-2027.pdf"
     }
@@ -414,33 +513,49 @@
     "TRIENNALE": 2040,
     "MAGISTRALE": 2550,
     "CICLO_UNICO": 2244
-   }
+   },
+   "scadenze": [
+    {
+     "id": "rata2-2627",
+     "data": "2026-12-18",
+     "titolo": {"it": "Seconda rata delle tasse", "en": "Second fee instalment", "es": "Segundo plazo de las tasas", "fr": "Deuxième versement des frais", "de": "Zweite Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è su Studenti Online.", "en": "The amount, if any, is on Studenti Online.", "es": "El importe, si corresponde, está en Studenti Online.", "fr": "Le montant, s'il est dû, est sur Studenti Online.", "de": "Ein fälliger Betrag steht in Studenti Online."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    },
+    {
+     "id": "rata3-2627",
+     "data": "2027-03-15",
+     "titolo": {"it": "Terza rata delle tasse", "en": "Third fee instalment", "es": "Tercer plazo de las tasas", "fr": "Troisième versement des frais", "de": "Dritte Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è su Studenti Online.", "en": "The amount, if any, is on Studenti Online.", "es": "El importe, si corresponde, está en Studenti Online.", "fr": "Le montant, s'il est dû, est sur Studenti Online.", "de": "Ein fälliger Betrag steht in Studenti Online."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    },
+    {
+     "id": "laurea-2526",
+     "data": "2027-03-31",
+     "titolo": {"it": "Ultimo giorno per laurearti nell'anno 2025/26", "en": "Last day to graduate in the 2025/26 year", "es": "Último día para graduarte en el curso 2025/26", "fr": "Dernier jour pour obtenir ton diplôme en 2025/26", "de": "Letzter Tag für den Abschluss im Jahr 2025/26"},
+     "nota": {"it": "Se non ti laurei entro questa data devi iscriverti al 2026/27. Professioni sanitarie: 30 aprile 2027.", "en": "If you do not graduate by this date you must enrol for 2026/27. Health professions: 30 April 2027.", "es": "Si no te gradúas antes de esta fecha tienes que inscribirte en 2026/27. Profesiones sanitarias: 30 de abril de 2027.", "fr": "Si tu n'obtiens pas ton diplôme avant cette date, tu dois t'inscrire en 2026/27. Professions de santé : 30 avril 2027.", "de": "Wenn du bis dahin nicht abschließt, musst du dich für 2026/27 einschreiben. Gesundheitsberufe: 30. April 2027."},
+     "per": "ultimoAnno",
+     "fonte": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    }
+   ]
   },
   "uniud.it": {
-   "scadenzaIsee": {
-    "it": "Serve la domanda sul sito ARDiS entro il 5 ottobre 2026, o in ritardo all'ateneo entro il 15 gennaio 2027: l'ISEE da solo non basta.",
-    "en": "You must apply on the ARDiS website by 5 October 2026, or late to the university by 15 January 2027: the ISEE alone is not enough."
-   },
+   "scadenzaIsee": {"it": "Serve la domanda sul sito ARDiS entro il 5 ottobre 2026, o in ritardo all'ateneo entro il 15 gennaio 2027: l'ISEE da solo non basta.", "en": "You must apply on the ARDiS website by 5 October 2026, or late to the university by 15 January 2027: the ISEE alone is not enough.", "es": "Hace falta la solicitud en la web de ARDiS antes del 5 de octubre de 2026, o con retraso a la universidad antes del 15 de enero de 2027: el ISEE por sí solo no basta.", "fr": "Il faut la demande sur le site ARDiS avant le 5 octobre 2026, ou en retard à l'université avant le 15 janvier 2027 : l'ISEE seul ne suffit pas.", "de": "Nötig ist der Antrag auf der ARDiS-Website bis 5. Oktober 2026 oder verspätet bei der Universität bis 15. Januar 2027: Der ISEE allein reicht nicht."},
    "note": [
-    {
-     "it": "Chi si immatricola per la prima volta con 100/100 alla maturità paga fino a 300 € in meno.",
-     "en": "First-time students with a 100/100 high school diploma pay up to €300 less."
-    }
+    {"it": "Chi si immatricola per la prima volta con 100/100 alla maturità paga fino a 300 € in meno.", "en": "First-time students with a 100/100 high school diploma pay up to €300 less.", "es": "Quien se matricula por primera vez con 100/100 en el examen de bachillerato paga hasta 300 € menos.", "fr": "Ceux qui s'inscrivent pour la première fois avec 100/100 au baccalauréat italien paient jusqu'à 300 € de moins.", "de": "Wer sich mit 100/100 in der Maturità zum ersten Mal einschreibt, zahlt bis zu 300 € weniger."}
    ],
    "fonti": [
     {
-     "titolo": {
-      "it": "Tasse, riduzioni ed esoneri",
-      "en": "Fees, reductions and exemptions"
-     },
+     "titolo": {"it": "Tasse, riduzioni ed esoneri", "en": "Fees, reductions and exemptions", "es": "Tasas, reducciones y exenciones", "fr": "Frais, réductions et exonérations", "de": "Gebühren, Ermäßigungen und Befreiungen"},
      "ente": "Università di Udine",
      "indirizzo": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri"
     },
     {
-     "titolo": {
-      "it": "Avviso tasse 2026/27",
-      "en": "Fee notice 2026/27"
-     },
+     "titolo": {"it": "Avviso tasse 2026/27", "en": "Fee notice 2026/27", "es": "Aviso de tasas 2026/27", "fr": "Avis sur les frais 2026/27", "de": "Gebührenbekanntmachung 2026/27"},
      "ente": "Università di Udine",
      "indirizzo": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri/allegati/avviso_aggiuntivo_2026-27/@@download/file/avviso_aggiuntivo_2026-27_IS-pub26.11.15.pdf"
     }
@@ -537,6 +652,35 @@
        "senzaIsee": 2000
       }
      ]
+    }
+   ],
+   "scadenze": [
+    {
+     "id": "isee-2627",
+     "data": "2027-01-15",
+     "titolo": {"it": "Domanda in ritardo per ridurre le tasse", "en": "Late application for lower fees", "es": "Solicitud tardía para reducir las tasas", "fr": "Demande tardive de réduction des frais", "de": "Verspäteter Antrag auf Gebührenermäßigung"},
+     "nota": {"it": "Per chi non l'ha fatta sul sito ARDiS entro il 5 ottobre: si invia a dirittoallostudio@uniud.it.", "en": "For those who did not apply on the ARDiS website by 5 October: send it to dirittoallostudio@uniud.it.", "es": "Para quien no la hizo en la web de ARDiS antes del 5 de octubre: se envía a dirittoallostudio@uniud.it.", "fr": "Pour ceux qui ne l'ont pas faite sur le site ARDiS avant le 5 octobre : à envoyer à dirittoallostudio@uniud.it.", "de": "Für alle, die ihn bis 5. Oktober nicht auf der ARDiS-Website gestellt haben: an dirittoallostudio@uniud.it senden."},
+     "per": "isee",
+     "modello": "isee",
+     "fonte": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri/allegati/avviso_aggiuntivo_2026-27/@@download/file/avviso_aggiuntivo_2026-27_IS-pub26.11.15.pdf"
+    },
+    {
+     "id": "rata2-2627",
+     "data": "2027-03-31",
+     "titolo": {"it": "Seconda rata delle tasse", "en": "Second fee instalment", "es": "Segundo plazo de las tasas", "fr": "Deuxième versement des frais", "de": "Zweite Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è nella tua area riservata.", "en": "The amount, if any, is in your student account.", "es": "El importe, si corresponde, está en tu área personal.", "fr": "Le montant, s'il est dû, est dans ton espace personnel.", "de": "Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri/allegati/avviso_aggiuntivo_2026-27/@@download/file/avviso_aggiuntivo_2026-27_IS-pub26.11.15.pdf"
+    },
+    {
+     "id": "rata3-2627",
+     "data": "2027-05-31",
+     "titolo": {"it": "Terza rata delle tasse", "en": "Third fee instalment", "es": "Tercer plazo de las tasas", "fr": "Troisième versement des frais", "de": "Dritte Gebührenrate"},
+     "nota": {"it": "L'importo, se dovuto, è nella tua area riservata.", "en": "The amount, if any, is in your student account.", "es": "El importe, si corresponde, está en tu área personal.", "fr": "Le montant, s'il est dû, est dans ton espace personnel.", "de": "Ein fälliger Betrag steht in deinem persönlichen Bereich."},
+     "per": "tutti",
+     "modello": "seconda",
+     "fonte": "https://www.uniud.it/it/didattica/area-servizi-studenti/servizi-studenti/diritto-allo-studio/tasse_merito/tasse-riduzioni-esoneri/allegati/avviso_aggiuntivo_2026-27/@@download/file/avviso_aggiuntivo_2026-27_IS-pub26.11.15.pdf"
     }
    ]
   }
